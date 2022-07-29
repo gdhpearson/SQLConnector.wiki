@@ -22,12 +22,12 @@ This will import an object called SQLConnector into your python file.
 
 To setup simple create a variable name of your choice and pass a dictionary with your MySQL login info (host, port, user, password, db).
 
-`loginInfo = {'host':'XXX',
-              'port':'xxx',
-              'user':'xxx',
-              'password':'xxx',
-              'db':'xxx'}
-
-mysql = SQLConnector(loginInfo)`
+`loginInfo = {'host':'XXX',`
+`              'port':'xxx',`
+`              'user':'xxx',`
+`              'password':'xxx',`
+`              'db':'xxx'}`
+``
+`mysql = SQLConnector(loginInfo)`
 
 _Note: For security reasons you generally shouldn't be writing your login info directly into your Python file and you are probably better importing this from a separate file. _
