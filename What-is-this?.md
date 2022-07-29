@@ -12,7 +12,7 @@ It should be noted, this isn't designed for creating databases or tables. The id
 
 # Guide to Use
 
-Initial setup
+## Initial setup
 
 As the script builds on PyMysql you will need PyMysql installed before use.
 
@@ -22,12 +22,31 @@ This will import an object called SQLConnector into your python file.
 
 To setup simple create a variable name of your choice and pass a dictionary with your MySQL login info (host, port, user, password, db).
 
-`loginInfo = {'host':'XXX',`
-`              'port':'xxx',`
-`              'user':'xxx',`
-`              'password':'xxx',`
-`              'db':'xxx'}`
-``
-`mysql = SQLConnector(loginInfo)`
+```
+loginInfo = {'host':'XXX',
+              'port':'xxx',
+              'user':'xxx',
+              'password':'xxx',
+              'db':'xxx'}
 
-_Note: For security reasons you generally shouldn't be writing your login info directly into your Python file and you are probably better importing this from a separate file. _
+mysql = SQLConnector(loginInfo)
+```
+
+_Note: For security reasons you generally shouldn't be writing your login info directly into your Python file and you are probably better importing this from a separate file._
+
+## Functions
+
+### Test Connection
+
+To test you've connected successfully you can use the testConnection function. This just returns the verion MySQL you are running, but only if the connection is successful.
+
+```mysql.testConnection()
+>>(('8.0.26',),)
+```
+
+### Connecting and Closing
+
+You can explicitly connect and close to the database as needed, although as we'll see in a second, this isn't necessary.
+
+
+
