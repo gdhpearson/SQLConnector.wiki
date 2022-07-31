@@ -99,9 +99,13 @@ One nice thing is that you don't need to explicitly connect with any of these fu
 
 **Read**
 
-The read function takes four required variables and one optional variable.
+The read function takes three required variables and one optional variable.
 
-_Instructions for this functions are are yet to be written_
+* The column containing the information as a string you want to retrieve. See note below about the all option.
+* The table you want to pull the data from as a string
+* A key/value pair containing the condition where the key is the column in the mysql table and the value is the value to check for. 
+* (Optional - keyFirst): Requires column is set to all (see below). keyFirst can be set to 'yes' or 1. Default is 0. If set to 'yes' or 1 it will include the key column in the MySQL table as the first item in the returned dictionary. Otherwise, keys are ignored.
+* (optional - returnAsDict): Requires column is set to all (see below). Also requires the table columns have been downloaded. returnAsDict can be set to 1 or yes. Default is 0. If set to 'yes' or 1 it will return each row as a dictionary whereby keys will be column names and values the returned value.
 
 **Add**
 
